@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  body {
+    background: #FFFFFF;
+    color: #000000;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #DC2626;
+    color: #FFFFFF;
+  }
+}
+
+/* Keep supporting copy consistently black while preserving heading colours. */
+body p,
+body label,
+body input,
+body textarea,
+body select,
+body option,
+body nav a,
+body footer a {
+  color: #000000 !important;
+}
+
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.float-soft { animation: float-soft 6s ease-in-out infinite; }
+
+@keyframes hero-image-drift {
+  0%, 100% { transform: scale(1.02); }
+  50% { transform: scale(1.08); }
+}
+
+.hero-image-drift {
+  animation: hero-image-drift 18s ease-in-out infinite;
+}
+
+@layer components {
+  /* Every interactive button follows the red + black brand rule. */
+  button {
+    background-color: #DC2626 !important;
+    color: #FFFFFF !important;
+    border-color: #B91C1C !important;
+  }
+
+  button svg {
+    color: #FFFFFF !important;
+  }
+
+  button:hover {
+    background-color: #B91C1C !important;
+  }
+
+  /* Network cards are white content cards, not CTA buttons. */
+  button[data-card="network"],
+  button[data-card="network"]:hover {
+    background-color: #FFFFFF !important;
+    color: #7F1D1D !important;
+  }
+
+  button[data-card="network"] svg {
+    color: #DC2626 !important;
+  }
+
+  /* Icon badges use the same red + white contrast everywhere. */
+  .bg-royal-800 svg,
+  .bg-royal-900 svg,
+  .bg-gold-400 svg {
+    color: #FFFFFF !important;
+  }
+
+  .field-label {
+    @apply block text-[10px] uppercase tracking-[0.16em] font-semibold text-royal-900/55 mb-1.5;
+  }
+
+  .field-input {
+    @apply w-full rounded-xl border border-gold-400/25 bg-ivory-100/70 px-3.5 py-3 text-sm text-royal-900 outline-none transition-colors focus:border-gold-500 focus:ring-2 focus:ring-gold-400/15;
+  }
+}
+
+/* Custom subtle red scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #DC2626;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C;
+}
