@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Menu, X, ShieldCheck, ArrowUpRight } from "lucide-react";
 import { BRAND_INFO } from "../data/siteContent";
+import logo from "../asset/logo/website logo.jpeg"
 
 const NAV_LINKS = [
   { label: "Find a Match", href: "#match-search" },
@@ -22,20 +23,28 @@ export default function Navbar({ onOpenInquiry }) {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${
-        scrolled
-          ? "bg-white border-b border-red-100 shadow-[0_8px_30px_rgba(127,29,29,0.08)] py-3"
-          : "bg-white/95 backdrop-blur-xl border-b border-red-100 shadow-sm py-4"
-      }`}
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${scrolled
+        ? "bg-white border-b border-red-100 shadow-[0_8px_30px_rgba(127,29,29,0.08)] py-3"
+        : "bg-white/95 backdrop-blur-xl border-b border-red-100 shadow-sm py-4"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         {/* Brand Mark */}
         <a href="#" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-full bg-royal-800 border border-red-200 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+
+
+          {/* <div className="w-10 h-10 rounded-full bg-royal-800 border border-red-200 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
             <span className="font-serif text-white text-xl font-semibold tracking-wider">
               UM
             </span>
-          </div>
+          </div> */}
+          <img
+            src={logo}
+            alt="Universal Matrimonials Logo"
+            className="h-10 w-10 rounded-full object-cover border border-red-200 shadow-md group-hover:scale-105 transition-transform duration-200"
+          />
+
+
           <div className="flex flex-col">
             <span className="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-royal-900 leading-none">
               {BRAND_INFO.name}
