@@ -20,8 +20,7 @@ export default function ContactSection({ defaultInterest = "ELITE Private Consul
 
   const handleWhatsApp = () => {
     const text = encodeURIComponent(
-      `Namaste Universal Matrimonials, I would like to initiate a confidential matchmaking consultation.\nName: ${
-        formData.familyName || "Prospective Family"
+      `Namaste Universal Matrimonials, I would like to initiate a confidential matchmaking consultation.\nName: ${formData.familyName || "Prospective Family"
       }\nCommunity: ${formData.community}\nInterest: ${formData.serviceType}`
     );
     window.open(`https://wa.me/${BRAND_INFO.whatsappNumber}?text=${text}`, "_blank");
