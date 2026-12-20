@@ -4,11 +4,11 @@ import { BRAND_INFO } from "../data/siteContent";
 import logo from "../asset/logo/website logo.jpeg"
 
 const NAV_LINKS = [
-  { label: "Find a Match", href: "#match-search" },
-  { label: "Our Story", href: "#story" },
-  { label: "Success Stories", href: "#success-story" },
-  { label: "Communities", href: "#communities" },
-  { label: "ELITE Division", href: "#elite" },
+  { label: "Find a Match", href: "/match-search" },
+  // { label: "Our Story", href: "/story" },
+  { label: "Clintale", href: "/client" },
+  { label: "Communities", href: "/communities" },
+  { label: "ELITE Division", href: "/elite" },
 ];
 
 export default function Navbar({ onOpenInquiry }) {

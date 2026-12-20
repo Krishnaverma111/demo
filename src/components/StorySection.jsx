@@ -209,6 +209,10 @@
 
 import React from "react";
 import { motion } from "framer-motion";
+import Electrotherm_india from "../asset/logo/clientage/Electrotherm india.jpg";
+import goodluck from "../asset/logo/clientage/goodluck.png";
+import PratapsonsHeritage from "../asset/logo/clientage/Pratapsons Heritage.jpg";
+import silverand from "../asset/logo/clientage/silverand art place logo.jpg";
 import {
   Compass,
   HeartHandshake,
@@ -223,39 +227,27 @@ import { STORY_CONTENT, MATCHMAKING_STEPS } from "../data/siteContent";
 const CLIENT_CIRCLE_LOGOS = [
   {
     id: "UM-01",
-    monogram: "VK",
-    tag: "Industrial",
-    bgClass: "from-royal-900 to-royal-800 text-gold-300 border-gold-400/40",
+    logoSrc: Electrotherm_india,
+    tag: "Electrotherm India",
+    ringClass: "border-gold-400/50 bg-white",
   },
   {
     id: "UM-02",
-    monogram: "✦",
-    tag: "NRI Circle",
-    bgClass: "from-ivory-100 to-ivory-200 text-royal-900 border-gold-500/40",
+    logoSrc: goodluck,
+    tag: "Goodluck",
+    ringClass: "border-gold-500/50 bg-ivory-100",
   },
   {
     id: "UM-03",
-    monogram: "HG",
-    tag: "Business",
-    bgClass: "from-royal-800 to-royal-900 text-white border-red-200/50",
+    logoSrc: PratapsonsHeritage,
+    tag: "Pratapsons Heritage",
+    ringClass: "border-red-200/70 bg-white",
   },
   {
     id: "UM-04",
-    monogram: "◈",
-    tag: "Heritage",
-    bgClass: "from-gold-500/20 to-gold-400/10 text-royal-900 border-gold-500/40",
-  },
-  {
-    id: "UM-05",
-    monogram: "NR",
-    tag: "Global",
-    bgClass: "from-royal-900 to-royal-700 text-gold-200 border-gold-400/35",
-  },
-  {
-    id: "UM-06",
-    monogram: "❖",
-    tag: "Private",
-    bgClass: "from-ivory-50 to-ivory-200 text-royal-800 border-gold-400/45",
+    logoSrc: silverand,
+    tag: "Silver & Art Place",
+    ringClass: "border-gold-500/50 bg-ivory-50",
   },
 ];
 
@@ -280,7 +272,7 @@ const CLIENT_SEGMENTS = [
 export default function StorySection() {
   return (
     <section
-      id="story"
+      id="client"
       className="relative py-24 bg-white border-y border-gold-400/20 overflow-x-clip"
     >
       <div className="pointer-events-none absolute -right-40 top-16 h-96 w-96 rounded-full bg-gold-400/10 blur-3xl" />
@@ -454,20 +446,22 @@ export default function StorySection() {
               </div>
 
               {/* Circle Logo Strip */}
-              <div className="grid grid-cols-3 sm:grid-cols-6 gap-4 py-1">
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-5 py-2">
                 {CLIENT_CIRCLE_LOGOS.map((item) => (
                   <div
                     key={item.id}
-                    className="group flex flex-col items-center text-center gap-2"
+                    className="group flex flex-col items-center text-center gap-2.5"
                   >
                     <div
-                      className={`h-16 w-16 rounded-full bg-gradient-to-br ${item.bgClass} border shadow-sm flex items-center justify-center transition-transform duration-300 group-hover:scale-105 group-hover:shadow-md`}
+                      className={`h-20 w-20 rounded-full overflow-hidden border shadow-sm flex items-center justify-center transition-transform duration-300 group-hover:scale-105 group-hover:shadow-md ${item.ringClass}`}
                     >
-                      <span className="font-serif text-lg font-semibold tracking-wider">
-                        {item.monogram}
-                      </span>
+                      <img  
+                        src={item.logoSrc}
+                        alt={item.tag}
+                        className="h-full w-full object-contain p-1.5 "
+                      />
                     </div>
-                    <span className="text-[11px] font-medium text-royal-900/75">
+                    <span className="text-xs font-medium text-royal-900/80">
                       {item.tag}
                     </span>
                   </div>
