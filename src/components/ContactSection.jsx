@@ -229,13 +229,13 @@ export default function ContactSection({ defaultInterest = "ELITE Private Consul
                   </div>
 
                   <div className="flex flex-wrap items-center gap-3 pt-2">
-                    <button
+                    {/* <button
                       type="submit"
                       className="flex-1 min-w-[200px] inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-royal-800 text-ivory-50 font-medium text-sm hover:bg-royal-700 transition-colors border border-gold-400/40"
                     >
                       <Send className="w-4 h-4 text-gold-300" />
                       <span>Submit Confidential Inquiry</span>
-                    </button>
+                    </button> */}
 
                     <button
                       type="button"

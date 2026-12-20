@@ -21,6 +21,7 @@ export default function WhyChooseUs() {
             <motion.div
               key={item.number}
               initial={{ opacity: 0, y: 18 }}
+              
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: idx * 0.06 }}
