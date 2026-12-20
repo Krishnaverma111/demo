@@ -39,7 +39,7 @@ export default function Footer() {
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-royal-900/50">
           <p>
-            © {new Date().getFullYear()} {BRAND_INFO.name}. All rights reserved.
+            © 2021- {new Date().getFullYear()} {BRAND_INFO.name}. All rights reserved.
           </p>
           <p>
             Strict Confidentiality Policy • No Public Profiles • Verified Alliances
