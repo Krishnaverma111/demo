@@ -272,8 +272,8 @@ const CLIENT_SEGMENTS = [
 export default function StorySection() {
   return (
     <section
-      id="client"
-      className="relative py-24 bg-white border-y border-gold-400/20 overflow-x-clip"
+      id="story"
+      className="relative py-24 bg-white border-y border-gold-400/20 overflow-x-clip  scroll-mt-24"
     >
       <div className="pointer-events-none absolute -right-40 top-16 h-96 w-96 rounded-full bg-gold-400/10 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -409,7 +409,7 @@ export default function StorySection() {
 
             {/* Our Clients Section with Circle Emblem Logos & VIP Privacy Highlight */}
             <div
-              id="our-clients"
+              id="client"
               className="rounded-3xl border border-gold-400/30 bg-ivory-50 p-6 sm:p-8 shadow-[0_12px_40px_rgb(22,11,16,0.04)] space-y-6"
             >
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-gold-400/20 pb-5">
