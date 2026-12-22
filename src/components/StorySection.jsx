@@ -273,7 +273,7 @@ export default function StorySection() {
   return (
     <section
       id="story"
-      className="relative py-24 bg-white border-y border-gold-400/20 overflow-x-clip  scroll-mt-24"
+      className="relative py-5 bg-white border-y border-gold-400/20 overflow-x-clip  scroll-mt-24"
     >
       <div className="pointer-events-none absolute -right-40 top-16 h-96 w-96 rounded-full bg-gold-400/10 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

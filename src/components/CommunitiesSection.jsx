@@ -9,7 +9,7 @@ export default function CommunitiesSection({ onOpenInquiry }) {
   return (
     <section
       id="communities"
-      className="py-24 bg-white border-y border-gold-400/20"
+      className="py-10 bg-white border-y border-gold-400/20"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-14">

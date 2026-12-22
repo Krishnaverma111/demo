@@ -6,7 +6,7 @@ export default function EliteDivision({ onOpenInquiry }) {
   return (
     <section
       id="elite"
-      className="py-24 bg-white text-royal-900 relative overflow-hidden"
+      className="py-5 bg-white text-royal-900 relative overflow-hidden"
     >
       {/* Luxury Gold Ambient Halos */}
       <div className="pointer-events-none absolute top-0 left-1/4 w-[500px] h-[500px] rounded-full bg-gold-400/10 blur-3xl" />

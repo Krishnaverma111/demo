@@ -12,7 +12,7 @@ const PROMISE_ICONS = {
 
 export default function PromiseBento() {
   return (
-    <section id="promise" className="py-24 bg-white">
+    <section id="promise" className="py-5 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
           <div>

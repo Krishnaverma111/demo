@@ -7,7 +7,7 @@ const ICONS = [UserCheck, Laptop, Users];
 
 export default function WhatWeDo() {
   return (
-    <section id="approach" className="py-24 bg-white">
+    <section id="approach" className="py-5 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-16">
           <span className="text-xs uppercase tracking-[0.22em] font-semibold text-gold-600">
